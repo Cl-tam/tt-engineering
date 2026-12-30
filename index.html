@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>T&amp;T Engineering Ver. 1.0 — Hong Kong Facade &amp; Structural Engineering Suite</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-badge">T&amp;T</span>
+        <span>T&amp;T Engineering</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#applicability" data-i18n="nav_app">Applicability</a>
+        <a href="#modules" data-i18n="nav_mod">Modules</a>
+        <a href="#guide" data-i18n="nav_guide">Quick Guide</a>
+        <a href="#download" data-i18n="nav_dl">Download</a>
+      </nav>
+      <button class="lang-btn" id="lang-btn">繁體中文</button>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-eyebrow" data-i18n="eyebrow">Portable Windows Engineering Suite</span>
+        <h1>T&amp;T Engineering<br />Ver. 1.0</h1>
+        <p class="hero-sub" data-i18n="hero_sub">
+          Fast, offline, single-file structural calculation software tailored for Hong Kong curtain wall, glazing, wind load, steel, aluminium, and connection design.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://github.com/Cl-tam/tt-engineering/releases/download/v1.0/T.T.Engineering.Ver.1.0.exe" download>
+            <span data-i18n="btn_dl">Download Ver. 1.0 (.exe)</span>
+          </a>
+          <a class="btn btn-secondary" href="#guide" data-i18n="btn_guide">Quick Guide</a>
+        </div>
+        <div class="hero-meta">
+          <span>Windows 10 / 11</span>
+          <span>•</span>
+          <span data-i18n="meta_portable">Single Portable .exe (~12 MB)</span>
+          <span>•</span>
+          <span data-i18n="meta_offline">100% Offline • No Mathcad License Needed</span>
+        </div>
+      </div>
+      <div class="hero-preview">
+        <img src="assets/app_preview.jpg" alt="T&T Engineering Ver. 1.0 Interface Preview" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Applicability / Standards -->
+  <section class="section" id="applicability">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="app_title">Applicability &amp; Hong Kong Codes</h2>
+        <p data-i18n="app_sub">Built specifically for Hong Kong facade engineers, curtain wall designers, and RSE / Buildings Department (BD) submission workflows.</p>
+      </div>
+      <div class="grid-4">
+        <div class="card">
+          <span class="card-code">HKWC 2019</span>
+          <h3 data-i18n="c1_t">Wind Effects 2019</h3>
+          <p data-i18n="c1_d">Per-element design wind pressure per Table 4-1, Table B2-1/B2-2, B2.3, Table B3-1, Table A1-1 directionality dropdown, and Appendix C1 size factors.</p>
+        </div>
+        <div class="card">
+          <span class="card-code">CoP SUG 2018</span>
+          <h3 data-i18n="c2_t">Structural Use of Glass</h3>
+          <p data-i18n="c2_d">MON, IGU, PVB/SGP laminated (with ASTM E1300-16), structural glass fins (LTB Annex C), sealant bite, and CoP DIL 2011 barrier load checks.</p>
+        </div>
+        <div class="card">
+          <span class="card-code">CoP SUOS 2011</span>
+          <h3 data-i18n="c3_t">Steel &amp; Connections</h3>
+          <p data-i18n="c3_d">Bolt &amp; screw fasteners (SCI P291 Table 5.1), multi-layout fillet welds (Table 9.2a), and S275/S355/SS316/SS304 section checks.</p>
+        </div>
+        <div class="card">
+          <span class="card-code">BS 8118 Part 1</span>
+          <h3 data-i18n="c4_t">Aluminium Extrusions</h3>
+          <p data-i18n="c4_d">6063-T6, 6061-T6, 6082-T6, and 3003-H14 capacity verification plus geometric section properties (T, RHS, C, L, I, CHS, Flat Bar).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modules -->
+  <section class="section alt" id="modules">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="mod_title">12 Built-in Engineering Modules</h2>
+        <p data-i18n="mod_sub">Every module is cross-verified against official Hong Kong codes and Mathcad benchmark templates.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <span class="card-code">Envelope &amp; Wind</span>
+          <h3>Wind Load (HKWC 2019)</h3>
+          <ul class="mod-list">
+            <li>Wall / Curtain Wall (Zone A / B)</li>
+            <li>Roof / Skylight (Pitch Interpolation)</li>
+            <li>Sunshades &amp; Architectural Fins (Case 1 / 2)</li>
+            <li>Balcony Balustrades &amp; Slabs</li>
+            <li>Canopies &amp; Free-Standing Parapets</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="card-code">Glass &amp; Glazing</span>
+          <h3>CoP SUG 2018 Suite</h3>
+          <ul class="mod-list">
+            <li>MON Single Glass (4-side / 2-side)</li>
+            <li>IGU / DGU + Imposed Barrier Load</li>
+            <li>LAM (PVB Layered / SGP Composite)</li>
+            <li>Multi-ply Glass Fin (Local + LTB)</li>
+            <li>Structural Sealant Bite &amp; Thickness</li>
+            <li>Batch Schedule (G1–Gn) &amp; Auto-Size</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="card-code">Structural &amp; Connections</span>
+          <h3>Steel, Alum. &amp; Profiles</h3>
+          <ul class="mod-list">
+            <li>101 — Bolt &amp; Screw Fasteners</li>
+            <li>201 — Fillet Weld (2/3/4-side, L, O)</li>
+            <li>301 — Steel / SS316 Section Check</li>
+            <li>302 — Aluminium Section (BS 8118)</li>
+            <li>401–407 — Section Properties Calculator</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Operation Guide -->
+  <section class="section" id="guide">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="guide_title">Quick Operation Guide</h2>
+        <p data-i18n="guide_sub">No installation, no registry changes — start calculating in four simple steps.</p>
+      </div>
+      <div class="grid-4">
+        <div class="card">
+          <div class="step-num">1</div>
+          <h3 data-i18n="s1_t">Download &amp; Run</h3>
+          <p data-i18n="s1_d">Double-click <code>T&amp;T Engineering Ver. 1.0.exe</code> directly from your desktop, USB drive, or company folder.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">2</div>
+          <h3 data-i18n="s2_t">Select Module / Preset</h3>
+          <p data-i18n="s2_d">Start with Wind Load (2019), click “Apply w_k” to push pressure to all glass modules, or load P2.1–P2.7 benchmarks.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">3</div>
+          <h3 data-i18n="s3_t">Check Live Results</h3>
+          <p data-i18n="s3_d">Edit geometry, thickness, or loads and instantly view PASS/FAIL banners, utilization bars, SVG sections, and charts.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">4</div>
+          <h3 data-i18n="s4_t">Export BD PDF</h3>
+          <p data-i18n="s4_d">Save project data as <code>.json</code> and click “Export BD PDF Report” to print a clean A4 calculation sheet.</p>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top:42px;">
+        <div>
+          <h3 style="font-size:22px;color:var(--navy);margin-bottom:10px;" data-i18n="rep_t">Submission-Ready A4 Calculation Sheets</h3>
+          <p style="color:var(--muted);font-size:14.5px;margin-bottom:14px;" data-i18n="rep_d">
+            Every module exports crisp, structured English calculation sheets with project headers, drawing references, Hong Kong code clauses, formula results, and summary pass/fail tables.
+          </p>
+          <p style="color:var(--muted);font-size:13.5px;" data-i18n="rep_note">
+            Self-test verified: Run <code>--self-test</code> to verify all built-in HKWC 2019, CoP SUG 2018, SUOS 2011, and BS 8118 benchmarks.
+          </p>
+        </div>
+        <div>
+          <img class="showcase-img" src="assets/report_preview.jpg" alt="BD Calculation Sheet and Chart Preview" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download -->
+  <section class="section alt" id="download">
+    <div class="container">
+      <div class="download-box">
+        <div>
+          <h2 data-i18n="dl_title">Ready to Use T&amp;T Engineering Ver. 1.0?</h2>
+          <p data-i18n="dl_sub">Windows 10 / 11 (64-bit) • Built-in Microsoft Edge WebView2 • Portable Single File</p>
+        </div>
+        <a class="btn btn-primary" href="https://github.com/Cl-tam/tt-engineering/releases/download/v1.0/T.T.Engineering.Ver.1.0.exe" download>
+          <span data-i18n="dl_btn">Download T&amp;T Engineering Ver. 1.0.exe</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 T&amp;T Engineering. Ver. 1.0</span>
+      <span>HKWC 2019 • CoP SUG 2018 • CoP SUOS 2011 • BS 8118</span>
+    </div>
+  </footer>
+
+  <script>
+    const DICT = {
+      en: {
+        lang_btn: "繁體中文",
+        nav_app: "Applicability", nav_mod: "Modules", nav_guide: "Quick Guide", nav_dl: "Download",
+        eyebrow: "Portable Windows Engineering Suite",
+        hero_sub: "Fast, offline, single-file structural calculation software tailored for Hong Kong curtain wall, glazing, wind load, steel, aluminium, and connection design.",
+        btn_dl: "Download Ver. 1.0 (.exe)", btn_guide: "Quick Guide",
+        meta_portable: "Single Portable .exe (~12 MB)", meta_offline: "100% Offline • No Mathcad License Needed",
+        app_title: "Applicability & Hong Kong Codes",
+        app_sub: "Built specifically for Hong Kong facade engineers, curtain wall designers, and RSE / Buildings Department (BD) submission workflows.",
+        c1_t: "Wind Effects 2019",
+        c1_d: "Per-element design wind pressure per Table 4-1, Table B2-1/B2-2, B2.3, Table B3-1, Table A1-1 directionality dropdown, and Appendix C1 size factors.",
+        c2_t: "Structural Use of Glass",
+        c2_d: "MON, IGU, PVB/SGP laminated (with ASTM E1300-16), structural glass fins (LTB Annex C), sealant bite, and CoP DIL 2011 barrier load checks.",
+        c3_t: "Steel & Connections",
+        c3_d: "Bolt & screw fasteners (SCI P291 Table 5.1), multi-layout fillet welds (Table 9.2a), and S275/S355/SS316/SS304 section checks.",
+        c4_t: "Aluminium Extrusions",
+        c4_d: "6063-T6, 6061-T6, 6082-T6, and 3003-H14 capacity verification plus geometric section properties (T, RHS, C, L, I, CHS, Flat Bar).",
+        mod_title: "12 Built-in Engineering Modules",
+        mod_sub: "Every module is cross-verified against official Hong Kong codes and Mathcad benchmark templates.",
+        guide_title: "Quick Operation Guide",
+        guide_sub: "No installation, no registry changes — start calculating in four simple steps.",
+        s1_t: "Download & Run", s1_d: "Double-click T&T Engineering Ver. 1.0.exe directly from your desktop, USB drive, or company folder.",
+        s2_t: "Select Module / Preset", s2_d: "Start with Wind Load (2019), click 'Apply w_k' to push pressure to all glass modules, or load P2.1–P2.7 benchmarks.",
+        s3_t: "Check Live Results", s3_d: "Edit geometry, thickness, or loads and instantly view PASS/FAIL banners, utilization bars, SVG sections, and charts.",
+        s4_t: "Export BD PDF", s4_d: "Save project data as .json and click 'Export BD PDF Report' to print a clean A4 calculation sheet.",
+        rep_t: "Submission-Ready A4 Calculation Sheets",
+        rep_d: "Every module exports crisp, structured English calculation sheets with project headers, drawing references, Hong Kong code clauses, formula results, and summary pass/fail tables.",
+        rep_note: "Self-test verified: Run --self-test to verify all built-in HKWC 2019, CoP SUG 2018, SUOS 2011, and BS 8118 benchmarks.",
+        dl_title: "Ready to Use T&T Engineering Ver. 1.0?",
+        dl_sub: "Windows 10 / 11 (64-bit) • Built-in Microsoft Edge WebView2 • Portable Single File",
+        dl_btn: "Download T&T Engineering Ver. 1.0.exe",
+      },
+      zh: {
+        lang_btn: "English",
+        nav_app: "適用介紹", nav_mod: "功能模組", nav_guide: "操作介紹", nav_dl: "下載軟件",
+        eyebrow: "免安裝 Windows 工程計算套件",
+        hero_sub: "專為香港幕牆、玻璃、風荷載、鋼材、鋁材及節點連接設計打造的快速、離線、單一執行檔工程計算軟件。",
+        btn_dl: "下載 Ver. 1.0 (.exe)", btn_guide: "查看操作介紹",
+        meta_portable: "單一免安裝 .exe（約 12 MB）", meta_offline: "100% 離線運作 • 免 Mathcad 授權",
+        app_title: "適用對象與香港規範",
+        app_sub: "專為香港幕牆工程師、玻璃結構設計師及 RSE／屋宇署 (BD) 入則審批工作流程設計。",
+        c1_t: "香港風荷載守則 2019",
+        c1_d: "支援 Table 4-1、B2-1/B2-2、B2.3、B3-1 分項構件計算、Table A1-1 風向系數下拉選單及 Appendix C1 尺寸系數。",
+        c2_t: "香港玻璃結構守則 2018",
+        c2_d: "單片、中空、PVB/SGP 夾膠（含 ASTM E1300-16）、玻璃肋 LTB 校核、結構膠寬度及 DIL 2011 人體水平荷載。",
+        c3_t: "鋼材與連接節點",
+        c3_d: "螺栓／螺絲（SCI P291 Table 5.1）、多佈局角焊縫（Table 9.2a）及 S275/S355/SS316/SS304 截面校核。",
+        c4_t: "鋁合金型材設計",
+        c4_d: "6063-T6、6061-T6、6082-T6、3003-H14 強度校核及 7 種標準截面特性計算器（T、RHS、C、L、I、CHS、Flat Bar）。",
+        mod_title: "內建 12 大工程計算模組",
+        mod_sub: "所有模組均已透過香港官方規範與 Mathcad 範本交叉驗證。",
+        guide_title: "快速操作介紹",
+        guide_sub: "無需安裝、不改動系統設定，4 個步驟即可開始計算。",
+        s1_t: "下載並執行", s1_d: "從桌面、USB 或公司伺服器直接雙擊 T&T Engineering Ver. 1.0.exe 即可啟動。",
+        s2_t: "選擇模組或預設", s2_d: "可先用 Wind Load (2019) 計算並一鍵套用風壓至玻璃模組，或載入 P2.1–P2.7 基準案例。",
+        s3_t: "即時檢視結果", s3_d: "輸入尺寸、厚度或荷載後，即時更新 PASS/FAIL 橫幅、利用率進度條、SVG 斷面圖與曲線。",
+        s4_t: "匯出 BD 計算書", s4_d: "支援儲存 .json 專案檔，並可一鍵列印／另存為 A4 英文 BD 審批格式 PDF 計算書。",
+        rep_t: "符合入則習慣的 A4 英文計算書",
+        rep_d: "每個模組皆可匯出清晰排版的英文計算書，含項目表頭、圖號、規範條文編號、計算結果與總結表。",
+        rep_note: "內建自動化驗證：執行 --self-test 即可檢驗全部 HKWC 2019、CoP SUG 2018、SUOS 2011 與 BS 8118 基準。",
+        dl_title: "立即使用 T&T Engineering Ver. 1.0",
+        dl_sub: "Windows 10 / 11 (64-bit) • 內建 Microsoft Edge WebView2 • 單檔免安裝",
+        dl_btn: "下載 T&T Engineering Ver. 1.0.exe",
+      },
+    };
+    let lang = "en";
+    document.getElementById("lang-btn").addEventListener("click", () => {
+      lang = lang === "en" ? "zh" : "en";
+      const d = DICT[lang];
+      document.getElementById("lang-btn").textContent = d.lang_btn;
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        if (d[el.dataset.i18n]) el.textContent = d[el.dataset.i18n];
+      });
+    });
+  </script>
+</body>
+</html>
