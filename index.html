@@ -17,7 +17,7 @@
         <a href="#applicability" data-i18n="nav_app">Applicability</a>
         <a href="#modules" data-i18n="nav_mod">Modules</a>
         <a href="#guide" data-i18n="nav_guide">Quick Guide</a>
-        <a href="#download" data-i18n="nav_dl">Download</a>
+        <a href="#download" data-i18n="nav_dl">Status</a>
       </nav>
       <button class="lang-btn" id="lang-btn">繁體中文</button>
     </div>
@@ -32,10 +32,10 @@
           Fast, offline, single-file structural calculation software tailored for Hong Kong curtain wall, glazing, wind load, steel, aluminium, and connection design.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="https://github.com/Cl-tam/tt-engineering/releases/download/v1.0/T.T.Engineering.Ver.1.0.exe" download>
-            <span data-i18n="btn_dl">Download Ver. 1.0 (.exe)</span>
-          </a>
-          <a class="btn btn-secondary" href="#guide" data-i18n="btn_guide">Quick Guide</a>
+          <span class="btn btn-secondary" style="cursor:default;opacity:0.9;">
+            <span data-i18n="btn_dl">Internal Preview — Download Coming Soon</span>
+          </span>
+          <a class="btn btn-primary" href="#guide" data-i18n="btn_guide">Quick Guide</a>
         </div>
         <div class="hero-meta">
           <span>Windows 10 / 11</span>
@@ -181,12 +181,12 @@
     <div class="container">
       <div class="download-box">
         <div>
-          <h2 data-i18n="dl_title">Ready to Use T&amp;T Engineering Ver. 1.0?</h2>
-          <p data-i18n="dl_sub">Windows 10 / 11 (64-bit) • Built-in Microsoft Edge WebView2 • Portable Single File</p>
+          <h2 data-i18n="dl_title">Public Download Coming Soon</h2>
+          <p data-i18n="dl_sub">T&amp;T Engineering Ver. 1.0 is currently in internal preview. Public download is temporarily disabled.</p>
         </div>
-        <a class="btn btn-primary" href="https://github.com/Cl-tam/tt-engineering/releases/download/v1.0/T.T.Engineering.Ver.1.0.exe" download>
-          <span data-i18n="dl_btn">Download T&amp;T Engineering Ver. 1.0.exe</span>
-        </a>
+        <span class="btn btn-secondary" style="cursor:default;opacity:0.95;">
+          <span data-i18n="dl_btn">Internal Preview Only</span>
+        </span>
       </div>
     </div>
   </section>
@@ -202,10 +202,10 @@
     const DICT = {
       en: {
         lang_btn: "繁體中文",
-        nav_app: "Applicability", nav_mod: "Modules", nav_guide: "Quick Guide", nav_dl: "Download",
+        nav_app: "Applicability", nav_mod: "Modules", nav_guide: "Quick Guide", nav_dl: "Status",
         eyebrow: "Portable Windows Engineering Suite",
         hero_sub: "Fast, offline, single-file structural calculation software tailored for Hong Kong curtain wall, glazing, wind load, steel, aluminium, and connection design.",
-        btn_dl: "Download Ver. 1.0 (.exe)", btn_guide: "Quick Guide",
+        btn_dl: "Internal Preview — Download Coming Soon", btn_guide: "Quick Guide",
         meta_portable: "Single Portable .exe (~12 MB)", meta_offline: "100% Offline • No Mathcad License Needed",
         app_title: "Applicability & Hong Kong Codes",
         app_sub: "Built specifically for Hong Kong facade engineers, curtain wall designers, and RSE / Buildings Department (BD) submission workflows.",
@@ -228,16 +228,16 @@
         rep_t: "Submission-Ready A4 Calculation Sheets",
         rep_d: "Every module exports crisp, structured English calculation sheets with project headers, drawing references, Hong Kong code clauses, formula results, and summary pass/fail tables.",
         rep_note: "Self-test verified: Run --self-test to verify all built-in HKWC 2019, CoP SUG 2018, SUOS 2011, and BS 8118 benchmarks.",
-        dl_title: "Ready to Use T&T Engineering Ver. 1.0?",
-        dl_sub: "Windows 10 / 11 (64-bit) • Built-in Microsoft Edge WebView2 • Portable Single File",
-        dl_btn: "Download T&T Engineering Ver. 1.0.exe",
+        dl_title: "Public Download Coming Soon",
+        dl_sub: "T&T Engineering Ver. 1.0 is currently in internal preview. Public download is temporarily disabled.",
+        dl_btn: "Internal Preview Only",
       },
       zh: {
         lang_btn: "English",
-        nav_app: "適用介紹", nav_mod: "功能模組", nav_guide: "操作介紹", nav_dl: "下載軟件",
+        nav_app: "適用介紹", nav_mod: "功能模組", nav_guide: "操作介紹", nav_dl: "開放狀態",
         eyebrow: "免安裝 Windows 工程計算套件",
         hero_sub: "專為香港幕牆、玻璃、風荷載、鋼材、鋁材及節點連接設計打造的快速、離線、單一執行檔工程計算軟件。",
-        btn_dl: "下載 Ver. 1.0 (.exe)", btn_guide: "查看操作介紹",
+        btn_dl: "內部預覽版 — 暫未開放公開下載", btn_guide: "查看操作介紹",
         meta_portable: "單一免安裝 .exe（約 12 MB）", meta_offline: "100% 離線運作 • 免 Mathcad 授權",
         app_title: "適用對象與香港規範",
         app_sub: "專為香港幕牆工程師、玻璃結構設計師及 RSE／屋宇署 (BD) 入則審批工作流程設計。",
@@ -260,9 +260,9 @@
         rep_t: "符合入則習慣的 A4 英文計算書",
         rep_d: "每個模組皆可匯出清晰排版的英文計算書，含項目表頭、圖號、規範條文編號、計算結果與總結表。",
         rep_note: "內建自動化驗證：執行 --self-test 即可檢驗全部 HKWC 2019、CoP SUG 2018、SUOS 2011 與 BS 8118 基準。",
-        dl_title: "立即使用 T&T Engineering Ver. 1.0",
-        dl_sub: "Windows 10 / 11 (64-bit) • 內建 Microsoft Edge WebView2 • 單檔免安裝",
-        dl_btn: "下載 T&T Engineering Ver. 1.0.exe",
+        dl_title: "暫未開放公開下載",
+        dl_sub: "T&T Engineering Ver. 1.0 目前為內部預覽版本，下載功能暫時關閉。",
+        dl_btn: "僅供內部預覽",
       },
     };
     let lang = "en";
